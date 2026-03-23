@@ -1,0 +1,1 @@
+- [x] Edit src/app/pages/About.tsx&#10;- [x] Edit src/app/components/Navigation.tsx&#10;- [x] Edit src/app/components/Footer.tsx
